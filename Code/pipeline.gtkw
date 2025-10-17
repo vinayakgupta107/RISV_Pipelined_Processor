@@ -1,0 +1,109 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Sun Sep 15 13:46:37 2024
+[*]
+[dumpfile] "D:\iverilog\RISC\RISC_Pipeline_Hazard\dump.vcd"
+[dumpfile_mtime] "Sun Sep 15 13:39:46 2024"
+[dumpfile_size] 21122
+[savefile] "D:\iverilog\RISC\RISC_Pipeline_Hazard\pipeline.gtkw"
+[timestart] 190
+[size] 1366 705
+[pos] -1 -1
+*-7.852897 600 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb.
+[treeopen] tb.dut.
+[sst_width] 197
+[signals_width] 245
+[sst_expanded] 1
+[sst_vpaned_height] 236
+@800200
+-Global inputs
+@28
+tb.clk
+tb.rst
+@1000200
+-Global inputs
+@800200
+-Fetch_Cycle
+@28
+tb.dut.PCSrcE
+@22
+tb.dut.PCTargetE[31:0]
+tb.dut.PCD[31:0]
+tb.dut.InstrD[31:0]
+tb.dut.PCPlus4D[31:0]
+@1000200
+-Fetch_Cycle
+@800200
+-Decode_Cycle
+@22
+tb.dut.PCE[31:0]
+tb.dut.PCPlus4E[31:0]
+tb.dut.RD_E[4:0]
+@28
+tb.dut.ALUControlE[2:0]
+tb.dut.ALUSrcE
+tb.dut.BranchE
+tb.dut.MemWriteE
+tb.dut.RegWriteE
+tb.dut.ResultSrcE
+@22
+tb.dut.RD1_E[31:0]
+tb.dut.RD2_E[31:0]
+tb.dut.Imm_Ext_E[31:0]
+@1000200
+-Decode_Cycle
+@800200
+-Execute_Cycle
+@22
+tb.dut.PCPlus4M[31:0]
+tb.dut.RD_M[4:0]
+@28
+tb.dut.MemWriteM
+tb.dut.RegWriteM
+tb.dut.ResultSrcM
+@22
+tb.dut.WriteDataM[31:0]
+tb.dut.ALU_ResultM[31:0]
+tb.dut.Execute.Src_A[31:0]
+tb.dut.Execute.Src_B[31:0]
+tb.dut.Execute.ResultE[31:0]
+@28
+tb.dut.Execute.ForwardA_E[1:0]
+tb.dut.Execute.ForwardB_E[1:0]
+@1000200
+-Execute_Cycle
+@800200
+-Memory_Cycle
+@22
+tb.dut.PCPlus4W[31:0]
+@28
+tb.dut.ResultSrcW
+@22
+tb.dut.ALU_ResultW[31:0]
+tb.dut.ReadDataW[31:0]
+@1000200
+-Memory_Cycle
+@800200
+-Register_Write_back
+@28
+tb.dut.RegWriteW
+@22
+tb.dut.RDW[4:0]
+tb.dut.ResultW[31:0]
+@1000200
+-Register_Write_back
+@28
+tb.dut.Forwarding_block.RegWriteM
+@29
+tb.dut.Forwarding_block.RegWriteW
+@28
+tb.dut.Forwarding_block.ForwardAE[1:0]
+tb.dut.Forwarding_block.ForwardBE[1:0]
+@22
+tb.dut.Forwarding_block.RD_M[4:0]
+tb.dut.Forwarding_block.RD_W[4:0]
+tb.dut.Forwarding_block.Rs1_E[4:0]
+tb.dut.Forwarding_block.Rs2_E[4:0]
+[pattern_trace] 1
+[pattern_trace] 0
